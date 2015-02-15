@@ -40,6 +40,8 @@ When choosing a feature or implementation, apply the following guidelines to det
 
 # Exceptions
 
+![Minimum Viable Product](https://pbs.twimg.com/media/BzmAjxKIIAAw0qM.jpg)
+
 Strategic trades are allowed between the *preferred* traits and are listed below with their justification. Exceptions are typically granted to improve developer or user experience.
 
 1. *none so far*
