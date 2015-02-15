@@ -25,7 +25,7 @@ When choosing a feature or implementation, apply the following guidelines to det
 * The feature's processor utilization, memory allocation, usage of API resources shall be minimized.
 * The feature's response time shall match similar pre-existing web sites or tools.
 
-## :white_check_mark: 5. Fluid
+## :white_check_mark: 5. Delightful
 
 * The impact to the site owner's normal work flow shall be minimized.
 * The owner or reader is delighted by the feature's behavior or presentation.
